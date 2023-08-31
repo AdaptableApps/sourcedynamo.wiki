@@ -1,33 +1,29 @@
-![Source Dynamo Code Automation Wiki](https://adaptableapps.net/images/Source_Dynamo_Logo_White_On_Black.svg)
+![Source Dynamo Code Automation Tool Wiki](https://www.adaptableapps.net/images/Source_Dynamo_Logo_White_On_Black.svg)
 
 ## Introduction
 
-Source Dynamo is a code automation tool that is cross-platform framework that allows building apps in a fraction of the time that work on all devices
+Source Dynamo is a code automation tool that is cross-platform, tech stack agnostic, and IDE agnostic, allowing for in-place code generation based on a central dataset.
 
-Whether you're building a new system, or maintaining an existing system, Source Dynamo can help you get there faster.
+Whether you are writing code with or without AI assistance, Source Dynamo allows you to propagate that code throughout your architecture.
+
+Ideal for enforcing code patterns and automating boilerplate code.
 
 ### Getting Started
 
 ## Linux
 [Setup](https://github.com/AdaptableApps/sourcedynamo/wiki/Linux-Setup)
 
-[//]: # ([Creating new System]&#40;https://github.com/AdaptableApps/sourcedynamo/wiki/Linux-New-System&#41;)
-
 ## macOS
 [Setup](https://github.com/AdaptableApps/sourcedynamo/wiki/macOS-Setup)
-
-[//]: # ([Creating new System]&#40;https://github.com/AdaptableApps/sourcedynamo/wiki/macOS-New-System&#41;)
 
 ## Windows
 [Setup](https://github.com/AdaptableApps/sourcedynamo/wiki/Windows-Setup)
 
-[//]: # ([Creating new System]&#40;https://github.com/AdaptableApps/sourcedynamo/wiki/Windows-New-System&#41;)
-
 ## Data Sources
 [System Workbook](https://github.com/AdaptableApps/sourcedynamo/wiki/System-Workbook)
 
-[//]: # (## Diagrams)
-[//]: # ([Diagrams]&#40;https://github.com/AdaptableApps/sourcedynamo/wiki/Diagrams&#41;)
+## Code Generation
+[Code Generation](https://github.com/AdaptableApps/sourcedynamo/wiki/Code-Generation)
 
-[//]: # (## FAQ)
-[//]: # ([How To]&#40;https://github.com/AdaptableApps/sourcedynamo/wiki/How-To&#41;)
+## Example Code
+[Examples](https://github.com/AdaptableApps/sourcedynamo/examples)

@@ -38,5 +38,5 @@ winget install AdaptableApps.SourceDynamo
 ```powershell
 sourcedynamo
 ```
-  - Answer the questions it asks for your licence information
+  - Answer the questions it asks for your subscription information
   - Close the Administrator Windows Terminal

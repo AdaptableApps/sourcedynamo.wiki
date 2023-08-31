@@ -1,4 +1,4 @@
-![Source Dynamo Code Automation Wiki](https://adaptableapps.net/images/Source_Dynamo_Logo_White_On_Black.svg)
+![Source Dynamo Code Automation Tool Wiki](https://www.adaptableapps.net/images/Source_Dynamo_Logo_White_On_Black.svg)
 
 ## Code Generation
 
@@ -6,7 +6,9 @@ Source Dynamo allows for cross-platform and tech stack agnostic code generation
 
 Please ensure you have followed the instructions for your chosen operating system from the Home page.
 
-You will need to create files in-place throughout your code base.
+In order for Source Dynamo to generate code you need first a [System Workbook](https://github.com/AdaptableApps/sourcedynamo/wiki/System-Workbook)
+
+Then you will need to create files in-place throughout your code base.
 You can create as many as you need, even multiple ones in the same folder for different types of files you are generating.
 
 There are 3 types of files
@@ -31,7 +33,7 @@ Once you have all set of these files in place you are ready to run the code gene
 ### NB:
 - if your chosen tech stacks projects are set to output `json` files into your build folders then you either need to:
   -  Configure your projects to exclude the `*.g.config.json` files
-  -  Or you need run a clean script to remove the build folders before running the code generator
+  -  Or you need run a clean script to remove the build output folders before running the code generator
 - Its also good practise to commit your changes to your chosen source control before running the code generator in-case you have configured something incorrecly and you end up changing or replacing files you didn't intend to.
 
 You to do the following to the code generation command before running the code generator:
@@ -39,6 +41,6 @@ You to do the following to the code generation command before running the code g
 - Set an local environment variable called `${{SystemCode}}_PATH_TO_CODE_GEN_DATASOURCE_FILE` to whatever the full path and file name is to your System Workbook
 
 To run the code generator open your chosen `Terminal` app and run the following command:
-```
+```shell
 sourcedynamo action=codegen codegendatafile=${{SystemCode}}_PATH_TO_CODE_GEN_DATASOURCE_FILE 
 ```

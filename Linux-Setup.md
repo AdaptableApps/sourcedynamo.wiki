@@ -37,3 +37,13 @@ sudo wget "https://releases.adaptableapps.net/sourcedynamo/latest/$SD_OS_AND_PRO
 sudo chmod +x install_aa_product.sh &&
 sudo ./install_aa_product.sh "Source Dynamo" "sourcedynamo" "$SD_OS_AND_PROCESSOR"
 ```
+
+### Source Dynamo Configuration:
+- 
+- Open your chosen Terminal
+- Run the following commands to configure Source Dynamo:
+```shell
+sudo sourcedynamo
+```
+- Answer the questions it asks for your subscription information
+- Now you are ready to start [Code Generation](https://github.com/AdaptableApps/sourcedynamo/wiki/Code-Generation)

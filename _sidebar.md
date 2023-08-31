@@ -4,23 +4,17 @@
 ## Linux
 [Setup](https://github.com/AdaptableApps/sourcedynamo/wiki/Linux-Setup)
 
-[Creating new System](https://github.com/AdaptableApps/sourcedynamo/wiki/Linux-New-System)
-
 ## macOS
 [Setup](https://github.com/AdaptableApps/sourcedynamo/wiki/macOS-Setup)
-
-[Creating new System](https://github.com/AdaptableApps/sourcedynamo/wiki/macOS-New-System)
 
 ## Windows
 [Setup](https://github.com/AdaptableApps/sourcedynamo/wiki/Windows-Setup)
 
-[Creating new System](https://github.com/AdaptableApps/sourcedynamo/wiki/Windows-New-System)
-
-## Source Dynamo Workbook
+## Data Sources
 [System Workbook](https://github.com/AdaptableApps/sourcedynamo/wiki/System-Workbook)
 
-## Diagrams
-[Diagrams](https://github.com/AdaptableApps/sourcedynamo/wiki/Diagrams)
+## Code Generation
+[Code Generation](https://github.com/AdaptableApps/sourcedynamo/wiki/Code-Generation)
 
-## FAQ
-[How To](https://github.com/AdaptableApps/sourcedynamo/wiki/How-To)
+## Example Code
+[Examples](https://github.com/AdaptableApps/sourcedynamo/examples)
