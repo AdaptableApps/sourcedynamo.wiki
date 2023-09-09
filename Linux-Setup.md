@@ -39,7 +39,7 @@ sudo ./install_aa_product.sh "Source Dynamo" "sourcedynamo" "$SD_OS_AND_PROCESSO
 ```
 
 ### Source Dynamo Configuration:
-- 
+
 - Open your chosen Terminal
 - Run the following commands to configure Source Dynamo:
 ```shell
