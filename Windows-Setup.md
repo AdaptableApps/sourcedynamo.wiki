@@ -27,8 +27,32 @@ winget install microsoft.windowsterminal
 
   - Open Windows Terminal and make sure you are on a Powershell tab
   - Run the following commands to install Source Dynamo:
+
+# Intel/Amd x64 Processors
+
+[//]: # (```powershell)
+[//]: # (winget install AdaptableApps.SourceDynamo)
+[//]: # (```)
 ```powershell
-winget install AdaptableApps.SourceDynamo
+Invoke-WebRequest -Uri "https://releases.adaptableapps.net/sourcedynamo/latest/win-x64/sourcedynamo.win-x64.msi" -Outfile "$Env:TEMP\sourcedynamo.win-x64.msi" && Start-Process "$Env:TEMP\sourcedynamo.win-x64.msi" -ArgumentList $MSIArguments -passthru | wait-process
+```
+
+# Intel/Amd x86 Processors
+
+[//]: # (```powershell)
+[//]: # (winget install AdaptableApps.SourceDynamo)
+[//]: # (```)
+```powershell
+Invoke-WebRequest -Uri "https://releases.adaptableapps.net/sourcedynamo/latest/win-x86/sourcedynamo.win-x64.msi" -Outfile "$Env:TEMP\sourcedynamo.win-x86.msi" && Start-Process "$Env:TEMP\sourcedynamo.win-x86.msi" -ArgumentList $MSIArguments -passthru | wait-process
+```
+
+# arm64 Processors
+
+[//]: # (```powershell)
+[//]: # (winget install AdaptableApps.SourceDynamo)
+[//]: # (```)
+```powershell
+Invoke-WebRequest -Uri "https://releases.adaptableapps.net/sourcedynamo/latest/win-x86/sourcedynamo.win-arm64.msi" -Outfile "$Env:TEMP\sourcedynamo.win-arm64.msi" && Start-Process "$Env:TEMP\sourcedynamo.win-arm64.msi" -ArgumentList $MSIArguments -passthru | wait-process
 ```
 
 ### Source Dynamo Configuration:
