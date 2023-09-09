@@ -33,10 +33,10 @@ winget install AdaptableApps.SourceDynamo
 
 ### Source Dynamo Configuration:
 - 
-- Open Windows Terminal as administrator and make sure you are on a Powershell tab
+- Open Windows Terminal as `Administrator` and make sure you are on a Powershell tab
 - Run the following commands to configure Source Dynamo:
 ```powershell
-sourcedynamo
+sourcedynamo configure
 ```
   - Answer the questions it asks for your subscription information
   - Close the Administrator Windows Terminal
