@@ -43,7 +43,7 @@ Invoke-WebRequest -Uri "https://releases.adaptableapps.net/sourcedynamo/latest/w
 [//]: # (winget install AdaptableApps.SourceDynamo)
 [//]: # (```)
 ```powershell
-Invoke-WebRequest -Uri "https://releases.adaptableapps.net/sourcedynamo/latest/win-x86/sourcedynamo.win-x64.msi" -Outfile "$Env:TEMP\sourcedynamo.win-x86.msi" && Start-Process "$Env:TEMP\sourcedynamo.win-x86.msi" -ArgumentList $MSIArguments -passthru | wait-process
+Invoke-WebRequest -Uri "https://releases.adaptableapps.net/sourcedynamo/latest/win-x86/sourcedynamo.win-x86.msi" -Outfile "$Env:TEMP\sourcedynamo.win-x86.msi" && Start-Process "$Env:TEMP\sourcedynamo.win-x86.msi" -ArgumentList $MSIArguments -passthru | wait-process
 ```
 
 # arm64 Processors
@@ -52,7 +52,7 @@ Invoke-WebRequest -Uri "https://releases.adaptableapps.net/sourcedynamo/latest/w
 [//]: # (winget install AdaptableApps.SourceDynamo)
 [//]: # (```)
 ```powershell
-Invoke-WebRequest -Uri "https://releases.adaptableapps.net/sourcedynamo/latest/win-x86/sourcedynamo.win-arm64.msi" -Outfile "$Env:TEMP\sourcedynamo.win-arm64.msi" && Start-Process "$Env:TEMP\sourcedynamo.win-arm64.msi" -ArgumentList $MSIArguments -passthru | wait-process
+Invoke-WebRequest -Uri "https://releases.adaptableapps.net/sourcedynamo/latest/win-arm64/sourcedynamo.win-arm64.msi" -Outfile "$Env:TEMP\sourcedynamo.win-arm64.msi" && Start-Process "$Env:TEMP\sourcedynamo.win-arm64.msi" -ArgumentList $MSIArguments -passthru | wait-process
 ```
 
 ### Source Dynamo Configuration:
