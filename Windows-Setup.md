@@ -23,6 +23,11 @@ Development of systems built with on Source Dynamo is supported on macOS, Linux 
 winget install microsoft.windowsterminal
 ```
 
+### Powershell Version 7 or higher
+- Latest Powershell Version for newer features required for commands further down below
+- Install Winget:
+  https://learn.microsoft.com/en-us/powershell/scripting/install/installing-powershell-on-windows?view=powershell-7.3
+
 ### Source Dynamo Installation:
 
   - Open Windows Terminal and make sure you are on a Powershell tab
@@ -43,7 +48,7 @@ Invoke-WebRequest -Uri "https://releases.adaptableapps.net/sourcedynamo/latest/w
 [//]: # (winget install AdaptableApps.SourceDynamo)
 [//]: # (```)
 ```powershell
-Invoke-WebRequest -Uri "https://releases.adaptableapps.net/sourcedynamo/latest/win-x86/sourcedynamo.win-x64.msi" -Outfile "$Env:TEMP\sourcedynamo.win-x86.msi" && Start-Process "$Env:TEMP\sourcedynamo.win-x86.msi" -ArgumentList $MSIArguments -passthru | wait-process
+Invoke-WebRequest -Uri "https://releases.adaptableapps.net/sourcedynamo/latest/win-x86/sourcedynamo.win-x86.msi" -Outfile "$Env:TEMP\sourcedynamo.win-x86.msi" && Start-Process "$Env:TEMP\sourcedynamo.win-x86.msi" -ArgumentList $MSIArguments -passthru | wait-process
 ```
 
 # arm64 Processors
@@ -52,7 +57,7 @@ Invoke-WebRequest -Uri "https://releases.adaptableapps.net/sourcedynamo/latest/w
 [//]: # (winget install AdaptableApps.SourceDynamo)
 [//]: # (```)
 ```powershell
-Invoke-WebRequest -Uri "https://releases.adaptableapps.net/sourcedynamo/latest/win-x86/sourcedynamo.win-arm64.msi" -Outfile "$Env:TEMP\sourcedynamo.win-arm64.msi" && Start-Process "$Env:TEMP\sourcedynamo.win-arm64.msi" -ArgumentList $MSIArguments -passthru | wait-process
+Invoke-WebRequest -Uri "https://releases.adaptableapps.net/sourcedynamo/latest/win-arm64/sourcedynamo.win-arm64.msi" -Outfile "$Env:TEMP\sourcedynamo.win-arm64.msi" && Start-Process "$Env:TEMP\sourcedynamo.win-arm64.msi" -ArgumentList $MSIArguments -passthru | wait-process
 ```
 
 ### Source Dynamo Configuration:
