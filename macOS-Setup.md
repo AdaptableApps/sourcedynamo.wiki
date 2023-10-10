@@ -18,7 +18,7 @@ Development of systems built with on Source Dynamo is supported on macOS, Linux 
 
 Run the following commands to install Source Dynamo in your chosen Terminal
 
-# Intel/Amd Processors
+#### Intel/Amd Processors
 
 ```shell
 export SD_OS_AND_PROCESSOR=osx-x64 &&
@@ -28,7 +28,7 @@ sudo chmod +x install_aa_product.sh &&
 sudo ./install_aa_product.sh "Source Dynamo" "sourcedynamo" "$SD_OS_AND_PROCESSOR"
 ```
 
-# Apple Silicon M1,M2 etc (Arm64) 
+#### Apple Silicon M1,M2 etc (Arm64) 
 
 ```shell
 export SD_OS_AND_PROCESSOR=osx-arm64 &&
@@ -39,7 +39,7 @@ sudo ./install_aa_product.sh "Source Dynamo" "sourcedynamo" "$SD_OS_AND_PROCESSO
 ```
 
 ### Source Dynamo Configuration:
-- 
+
 - Open your chosen Terminal
 - Run the following commands to configure Source Dynamo:
 ```shell
