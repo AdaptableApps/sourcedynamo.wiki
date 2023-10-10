@@ -61,7 +61,7 @@ Invoke-WebRequest -Uri "https://releases.adaptableapps.net/sourcedynamo/latest/w
 ```
 
 ### Source Dynamo Configuration:
-- 
+
 - Open Windows Terminal as `Administrator` and make sure you are on a Powershell tab
 - Run the following commands to configure Source Dynamo:
 ```powershell
