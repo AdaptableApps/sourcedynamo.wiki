@@ -8,6 +8,7 @@ Development of systems built with on Source Dynamo is supported on macOS, Linux 
 `Note:`
 - See below for detailed compatibility, as not all platforms projects can be built on all operating systems due to restrictions in the build tools that are beyond our control
 - Please ensure all files you create are encoded as `UTF-8` and `LF` line endings for cross platform compatibility.
+- It is not supported to install Source Dynamo into WSL - rather follow the below instructions and run it from your Windows Terminal
 
 ## Setting up Windows for development
 
@@ -26,7 +27,7 @@ winget install microsoft.windowsterminal
 ### Powershell Version 7 or higher
 - Latest Powershell Version for newer features required for commands further down below
 - Install Winget:
-  https://learn.microsoft.com/en-us/powershell/scripting/install/installing-powershell-on-windows?view=powershell-7.3
+  https://learn.microsoft.com/en-us/powershell/scripting/install/installing-powershell-on-windows?view=powershell-7.4
 
 ### Source Dynamo Installation:
 
