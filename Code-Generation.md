@@ -39,8 +39,9 @@ Once you have all set of these files in place you are ready to run the code gene
 You to do the following to the code generation command before running the code generator:
 - Replace `{{SystemCode}}` with your chosen SystemCode you have put in your workbook on the `Config` Worksheet
 - Set an local environment variable called `${{SystemCode}}_PATH_TO_CODE_GEN_DATASOURCE_FILE` to whatever the full path and file name is to your System Workbook
+- You specify folder names you want to exclude through the `excludedfolders` parameter. You can specify multiple folder names by using the | delimiter
 
 To run the code generator open your chosen `Terminal` app and run the following command:
 ```shell
-sourcedynamo action=codegen codegendatafile=${{SystemCode}}_PATH_TO_CODE_GEN_DATASOURCE_FILE 
+sourcedynamo action=codegen codegendatafile=${{SystemCode}}_PATH_TO_CODE_GEN_DATASOURCE_FILE excludedfolders="bin|obj"
 ```
